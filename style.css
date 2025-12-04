@@ -1,0 +1,258 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    background: #020202;
+    color: #e6e6e6;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 14px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(0,255,255,0.2);
+    z-index: 100;
+}
+
+nav img {
+    height: 45px;
+}
+
+nav ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #dffcff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 6px #00eaff;
+}
+
+/* HEADER WITH BACKGROUND IMAGE */
+header {
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+
+    /* 🔵 Replace this with your own image */
+    background: url(../../Downloads/background.jpg) center/cover no-repeat;
+}
+
+header h1 {
+    font-size: 60px;
+    color: #dffcff;
+    text-shadow: 0 0 15px #00eaff;
+    z-index: 3;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 35px;
+    color: #00eaff;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+/* INTRO AIMLABS STYLE BOX */
+.definition-box {
+    margin-top: 140px;
+    background: url(../../Downloads/introbckgrnd.jpg) center/cover no-repeat;
+    padding: 120px;
+    border-radius: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark teal overlay like Aimlabs */
+.definition-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 100, 110, 0.75); 
+    backdrop-filter: blur(2px);
+}
+
+.definition-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+}
+
+.definition-content h2 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.definition-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #e5faff;
+    max-width: 90%;
+}
+.prevent-section {
+    padding: 120px 80px;
+    background: #070707;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 255, 255, 0.18);
+    margin-top: 80px;
+}
+
+.prevent-title {
+    font-size: 85px;
+    text-align: center;
+    font-weight: 900;
+    color: #5af3ff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.prevent-section h2 {
+    text-align: center;
+    font-size: 42px;
+    color: #dffcff;
+    margin-bottom: 40px;
+}
+
+.prevent-grid p {
+    font-size: 20px;
+    color: #cfeff5;
+    line-height: 1.9;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* GOAL SECTION */
+.goal-section {
+    padding: 80px 50px;
+    margin: 60px auto;
+    background: #0b0b0b;
+    border-radius: 25px;
+    border: 1px solid rgba(0, 255, 255, 0.25);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.07);
+}
+
+.goal-section h2 {
+    font-size: 40px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.goal-section p {
+    font-size: 20px;
+    line-height: 1.9;
+    color: #d8faff;
+    letter-spacing: 0.3px;
+}
+
+
+/* CONTACT SECTION */
+.contact-section {
+    padding: 60px 40px;
+    max-width: 1100px;
+    margin: 40px auto 90px auto;
+    background: #090909;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 255, 255, 0.15);
+}
+
+.contact-section h2 {
+    color: #00eaff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #e6feff;
+    font-size: 18px;
+}
+/* PROTEST IMAGE SECTION - Formal Style */
+.protest-section {
+    margin: 60px auto;
+    max-width: 1000px;
+    padding: 20px;
+    background: #111;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+
+.protest-section h2 {
+    font-size: 32px;
+    color: #00eaff;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.protest-section figure {
+    margin: 0;
+}
+
+.protest-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.protest-section figcaption {
+    font-size: 13px;
+    font-style: italic;
+    color: #b0b0b0;
+    text-align: right;
+    margin-top: 8px;
+}
+
+.protest-section figcaption a {
+    color: #00eaff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.protest-section figcaption a:hover {
+    color: #5af3ff;
+    text-shadow: 0 0 4px #5af3ff;
+}
+
