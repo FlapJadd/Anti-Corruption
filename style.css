@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
     margin: 0;
     padding: 0;
@@ -59,8 +59,7 @@ header {
     position: relative;
     overflow: hidden;
 
-    /* 🔵 Replace this with your own image */
-    background: url(../../Downloads/background.jpg) center/cover no-repeat;
+    background: url(../background.jpg) center/cover no-repeat;
 }
 
 header h1 {
@@ -88,21 +87,18 @@ p {
     line-height: 1.8;
 }
 
-/* Smooth Scroll */
 html {
     scroll-behavior: smooth;
 }
-/* INTRO AIMLABS STYLE BOX */
 .definition-box {
     margin-top: 140px;
-    background: url(../../Downloads/introbckgrnd.jpg) center/cover no-repeat;
+    background:url(../../../Downloads/introbckgrnd.jpg) center/cover no-repeat;
     padding: 120px;
     border-radius: 50px;
     position: relative;
     overflow: hidden;
 }
 
-/* Dark teal overlay like Aimlabs */
 .definition-box::before {
     content: "";
     position: absolute;
@@ -255,4 +251,85 @@ html {
     color: #5af3ff;
     text-shadow: 0 0 4px #5af3ff;
 }
+/* AIMLABS-STYLE LAWS SECTION */
+.laws-section {
+    padding: 120px 60px;
+    border-radius: 30px;
+    background: #0b0b0b url(../../../Downloads/judge.jpg) center/cover no-repeat;
+    margin-top: 80px;
+    border: 1px solid rgba(0, 255, 255, 0.12);
+}
+
+/* Title and Subtitle */
+.laws-header {
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.laws-main-title {
+    font-size: 78px;
+    font-weight: 900;
+    color: #5af3ff;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.laws-subtitle {
+    margin-top: 10px;
+    color: #d7faff;
+    font-size: 20px;
+}
+
+/* Grid Layout */
+.laws-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 32px;
+}
+
+/* Cards */
+.law-card {
+    background: rgba(10, 10, 10, 0.55);
+    border: 1px solid rgba(0, 255, 255, 0.22);
+    border-radius: 16px;
+    padding: 26px;
+    backdrop-filter: blur(4px);
+    transition: 0.25s ease;
+}
+
+/* Tags (yellow labels like screenshot) */
+.law-tag {
+    display: inline-block;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: #ffd700;
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+/* Card Headings */
+.law-card h3 {
+    font-size: 24px;
+    color: #00eaff;
+    margin-bottom: 10px;
+}
+
+/* Card Text */
+.law-card p {
+    color: #d0faff;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+/* Hover */
+.law-card:hover {
+    transform: translateY(-5px);
+    border-color: #00eaff;
+    box-shadow: 0 0 18px rgba(0, 255, 255, 0.25);
+}
+
+
 
